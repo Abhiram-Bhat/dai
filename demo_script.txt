@@ -1,0 +1,41 @@
+# Dumroo AI Query System - Demo Script
+
+## 1-Minute Video Demo Script
+
+### [0:00-0:10] Introduction
+"Hi, I'm Abhiram Bhat, and today I'll be demonstrating the Dumroo AI Natural Query System - an intelligent system that allows administrators to query student data using natural language while enforcing role-based access control. The best part? It works completely offline with no external API dependencies."
+
+### [0:10-0:25] Role Selection & Permissions
+"Let me start by showing you the role-based access control. I'll select Sarah Johnson, who can only access Grade 8 students from the East region. You can see her permissions displayed here - limited access compared to a super admin. The system enforces these restrictions automatically."
+
+### [0:25-0:45] Natural Language Queries
+"Now let's try some natural language queries. I'll ask: 'Which students in Grade 8 have not submitted their homework?' The local NLP engine processes this query instantly and returns the relevant results. Let me try another one: 'Show me students with quiz scores above 80' - and you can see the instant results with visual score indicators."
+
+### [0:45-0:55] Access Control in Action
+"Here's where the security comes in. If Sarah tries to access Grade 7 data outside her scope, she gets an access denied message. This ensures data security and privacy while maintaining usability. All processing happens locally - no external APIs needed."
+
+### [0:55-1:00] Conclusion
+"The system successfully combines advanced local natural language processing with robust role-based access control, making student data management both intuitive and secure - completely offline."
+
+## Key Features to Highlight:
+- Local natural language processing (no external APIs)
+- Real-time role-based filtering
+- Clean, responsive UI design
+- Access control enforcement
+- Visual data representation
+- 100% offline operation
+
+## Technical Stack Mentioned:
+- Next.js 15 with TypeScript
+- Custom local NLP engine (no AI APIs)
+- Prisma ORM with SQLite
+- shadcn/ui components
+- Role-based access control system
+- Advanced pattern matching
+
+## Privacy & Security Benefits:
+- No external API calls or data sharing
+- All processing happens locally
+- Role-based access control
+- No API keys required
+- Complete data privacy
